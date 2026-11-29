@@ -46,7 +46,17 @@
           "container": "/etc/authelia/"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 88505124,
+          "pulls_formatted": "88.5M",
+          "stars": 214,
+          "hub_url": "https://hub.docker.com/r/authelia/authelia",
+          "last_updated": "2026-11-29T13:42:59.997435Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -98,7 +108,17 @@
           "container": "/zusam/data"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 28034,
+          "pulls_formatted": "28.0K",
+          "stars": 6,
+          "hub_url": "https://hub.docker.com/r/zusam/zusam",
+          "last_updated": "2026-10-22T22:16:00.703861Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -156,7 +176,25 @@
           "container": "/music"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 51070767,
+          "pulls_formatted": "51.1M",
+          "stars": 163,
+          "hub_url": "https://hub.docker.com/r/linuxserver/beets",
+          "last_updated": "2026-11-28T01:59:07.840865Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-beets",
+          "stars": 192,
+          "forks": 56,
+          "issues": 0,
+          "updated": "2026-11-20T09:38:29Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -180,7 +218,17 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 369753293,
+          "pulls_formatted": "369.8M",
+          "stars": 1514,
+          "hub_url": "https://hub.docker.com/r/vaultwarden/server",
+          "last_updated": "2026-11-24T12:41:25.845231Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -228,7 +276,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 50801485,
+          "pulls_formatted": "50.8M",
+          "stars": 85,
+          "hub_url": "https://hub.docker.com/r/linuxserver/booksonic",
+          "last_updated": "2022-02-11T07:46:19.14342Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-booksonic",
+          "stars": 29,
+          "forks": 10,
+          "issues": 0,
+          "updated": "2025-12-08T10:28:28Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -306,7 +372,17 @@
           "container": "/home/node/trilium-data"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 14198863,
+          "pulls_formatted": "14.2M",
+          "stars": 144,
+          "hub_url": "https://hub.docker.com/r/zadam/trilium",
+          "last_updated": "2026-11-29T08:57:24.288558Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -346,7 +422,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 22746629,
+          "pulls_formatted": "22.7M",
+          "stars": 97,
+          "hub_url": "https://hub.docker.com/r/linuxserver/cops",
+          "last_updated": "2026-11-20T10:15:56.142971Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-cops",
+          "stars": 51,
+          "forks": 15,
+          "issues": 1,
+          "updated": "2026-11-09T00:07:58Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -385,7 +479,17 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 4871945,
+          "pulls_formatted": "4.9M",
+          "stars": 59,
+          "hub_url": "https://hub.docker.com/r/kizaing/kavita",
+          "last_updated": "2024-04-12T23:12:30.629225Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -486,7 +590,17 @@
           "container": "/var/www/html/images"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 13163721,
+          "pulls_formatted": "13.2M",
+          "stars": 115,
+          "hub_url": "https://hub.docker.com/r/nmtan/chevereto",
+          "last_updated": "2022-04-17T19:42:28.747941Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -509,7 +623,17 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 1231600,
+          "pulls_formatted": "1.2M",
+          "stars": 3,
+          "hub_url": "https://hub.docker.com/r/gregyankovoy/chowdown",
+          "last_updated": "2020-01-31T21:04:36.874575Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -561,7 +685,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 71624303,
+          "pulls_formatted": "71.6M",
+          "stars": 742,
+          "hub_url": "https://hub.docker.com/r/linuxserver/code-server",
+          "last_updated": "2026-11-29T01:31:38.215677Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-code-server",
+          "stars": 2008,
+          "forks": 368,
+          "issues": 1,
+          "updated": "2026-11-29T00:18:55Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -596,7 +738,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 2404374,
+          "pulls_formatted": "2.4M",
+          "stars": 24,
+          "hub_url": "https://hub.docker.com/r/linuxserver/codiad",
+          "last_updated": "2019-06-11T10:37:45.031324Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-codiad",
+          "stars": 21,
+          "forks": 17,
+          "issues": 0,
+          "updated": "2023-01-28T18:06:44Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -640,7 +800,25 @@
           "container": "/movies"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 149871187,
+          "pulls_formatted": "149.9M",
+          "stars": 390,
+          "hub_url": "https://hub.docker.com/r/linuxserver/couchpotato",
+          "last_updated": "2022-03-01T00:20:01.390627Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-couchpotato",
+          "stars": 152,
+          "forks": 65,
+          "issues": 0,
+          "updated": "2026-04-07T08:54:42Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -676,7 +854,25 @@
           "container": "/music"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 7664622,
+          "pulls_formatted": "7.7M",
+          "stars": 70,
+          "hub_url": "https://hub.docker.com/r/linuxserver/daapd",
+          "last_updated": "2025-01-18T14:53:02.548104Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-daapd",
+          "stars": 109,
+          "forks": 36,
+          "issues": 0,
+          "updated": "2026-08-11T05:40:22Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -700,7 +896,17 @@
           "container": "/dashmachine/dashmachine/user_data"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 11334660,
+          "pulls_formatted": "11.3M",
+          "stars": 41,
+          "hub_url": "https://hub.docker.com/r/rmountjoy/dashmachine",
+          "last_updated": "2020-09-22T11:45:54.165417Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -741,7 +947,25 @@
           "container": "/downloads"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 4729269,
+          "pulls_formatted": "4.7M",
+          "stars": 43,
+          "hub_url": "https://hub.docker.com/r/linuxserver/davos",
+          "last_updated": "2026-11-15T15:16:59.481163Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-davos",
+          "stars": 14,
+          "forks": 6,
+          "issues": 0,
+          "updated": "2026-01-23T22:30:00Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -810,7 +1034,25 @@
           "container": "/downloads"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 333422409,
+          "pulls_formatted": "333.4M",
+          "stars": 607,
+          "hub_url": "https://hub.docker.com/r/linuxserver/deluge",
+          "last_updated": "2026-11-24T02:38:08.077531Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-deluge",
+          "stars": 297,
+          "forks": 89,
+          "issues": 1,
+          "updated": "2026-11-28T18:02:12Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -848,7 +1090,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 25695412,
+          "pulls_formatted": "25.7M",
+          "stars": 112,
+          "hub_url": "https://hub.docker.com/r/linuxserver/domoticz",
+          "last_updated": "2023-11-29T20:00:41.903833Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-domoticz",
+          "stars": 42,
+          "forks": 22,
+          "issues": 0,
+          "updated": "2025-03-26T00:22:38Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -886,7 +1146,25 @@
       "restart_policy": "unless-stopped",
       "title": "Duck DNS",
       "type": 1,
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 212735917,
+          "pulls_formatted": "212.7M",
+          "stars": 426,
+          "hub_url": "https://hub.docker.com/r/linuxserver/duckdns",
+          "last_updated": "2026-11-23T13:51:06.828809Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-duckdns",
+          "stars": 377,
+          "forks": 50,
+          "issues": 1,
+          "updated": "2026-11-28T14:58:28Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -933,7 +1211,25 @@
           "container": "/source"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 182845330,
+          "pulls_formatted": "182.8M",
+          "stars": 431,
+          "hub_url": "https://hub.docker.com/r/linuxserver/duplicati",
+          "last_updated": "2026-11-28T12:43:54.27885Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-duplicati",
+          "stars": 449,
+          "forks": 41,
+          "issues": 0,
+          "updated": "2026-11-29T12:25:45Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -983,7 +1279,25 @@
           "container": "/data/movies"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 46182741,
+          "pulls_formatted": "46.2M",
+          "stars": 226,
+          "hub_url": "https://hub.docker.com/r/linuxserver/emby",
+          "last_updated": "2026-11-29T12:55:24.444489Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-emby",
+          "stars": 151,
+          "forks": 49,
+          "issues": 3,
+          "updated": "2026-11-29T13:15:17Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -1007,7 +1321,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 10534293,
+          "pulls_formatted": "10.5M",
+          "stars": 32,
+          "hub_url": "https://hub.docker.com/r/linuxserver/embystat",
+          "last_updated": "2023-10-25T20:00:23.65077Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-embystat",
+          "stars": 7,
+          "forks": 3,
+          "issues": 0,
+          "updated": "2025-01-15T17:09:35Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -1035,7 +1367,17 @@
           "container": "/myfiles"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 5548050,
+          "pulls_formatted": "5.5M",
+          "stars": 237,
+          "hub_url": "https://hub.docker.com/r/80x86/filebrowser",
+          "last_updated": "2022-12-26T19:58:40.651316Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -1070,7 +1412,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 49230280,
+          "pulls_formatted": "49.2M",
+          "stars": 210,
+          "hub_url": "https://hub.docker.com/r/linuxserver/freshrss",
+          "last_updated": "2026-11-23T09:12:43.250561Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-freshrss",
+          "stars": 238,
+          "forks": 28,
+          "issues": 0,
+          "updated": "2026-11-24T16:31:00Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -1128,7 +1488,25 @@
           "container": "/mylar"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 3112951,
+          "pulls_formatted": "3.1M",
+          "stars": 14,
+          "hub_url": "https://hub.docker.com/r/linuxserver/gazee",
+          "last_updated": "2019-06-11T21:04:26.661558Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-gazee",
+          "stars": 3,
+          "forks": 1,
+          "issues": 0,
+          "updated": "2025-01-15T17:32:45Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -1152,7 +1530,17 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 57257029,
+          "pulls_formatted": "57.3M",
+          "stars": 204,
+          "hub_url": "https://hub.docker.com/r/oznu/guacamole",
+          "last_updated": "2021-02-07T06:28:12.98484Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -1192,7 +1580,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 58292882,
+          "pulls_formatted": "58.3M",
+          "stars": 192,
+          "hub_url": "https://hub.docker.com/r/linuxserver/grocy",
+          "last_updated": "2026-11-20T10:13:07.440585Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-grocy",
+          "stars": 444,
+          "forks": 65,
+          "issues": 1,
+          "updated": "2026-11-19T21:13:17Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -1228,7 +1634,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 21215722,
+          "pulls_formatted": "21.2M",
+          "stars": 91,
+          "hub_url": "https://hub.docker.com/r/linuxserver/htpcmanager",
+          "last_updated": "2026-11-25T05:54:54.189433Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-htpcmanager",
+          "stars": 30,
+          "forks": 13,
+          "issues": 0,
+          "updated": "2026-11-11T04:06:31Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -1271,7 +1695,25 @@
           "container": "/music"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 89035845,
+          "pulls_formatted": "89.0M",
+          "stars": 224,
+          "hub_url": "https://hub.docker.com/r/linuxserver/headphones",
+          "last_updated": "2023-10-17T13:26:28.673826Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-headphones",
+          "stars": 48,
+          "forks": 26,
+          "issues": 0,
+          "updated": "2026-08-22T00:28:20Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -1309,7 +1751,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 589223980,
+          "pulls_formatted": "589.2M",
+          "stars": 1158,
+          "hub_url": "https://hub.docker.com/r/linuxserver/heimdall",
+          "last_updated": "2026-11-28T01:39:32.685608Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-heimdall",
+          "stars": 363,
+          "forks": 51,
+          "issues": 0,
+          "updated": "2026-11-28T06:47:10Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -1338,7 +1798,17 @@
           "container": "/www/config.yml"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 46237447,
+          "pulls_formatted": "46.2M",
+          "stars": 204,
+          "hub_url": "https://hub.docker.com/r/b4bz/homer",
+          "last_updated": "2026-11-19T09:05:43.109776Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -1592,7 +2062,17 @@
           "container": "/app/data"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 11762828,
+          "pulls_formatted": "11.8M",
+          "stars": 127,
+          "hub_url": "https://hub.docker.com/r/pawelmalak/flame",
+          "last_updated": "2026-04-24T17:20:59.928544Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -1615,7 +2095,17 @@
           "container": "/var/lib/mysql"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 20457928,
+          "pulls_formatted": "20.5M",
+          "stars": 205,
+          "hub_url": "https://hub.docker.com/r/huginn/huginn",
+          "last_updated": "2026-11-26T19:52:51.589747Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -1650,7 +2140,17 @@
           "container": "/data"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 2676260,
+          "pulls_formatted": "2.7M",
+          "stars": 12,
+          "hub_url": "https://hub.docker.com/r/bropat/eufy-security-ws",
+          "last_updated": "2026-09-12T12:36:47.277361Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -1737,7 +2237,25 @@
           "container": "/downloads"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 1576624341,
+          "pulls_formatted": "1576.6M",
+          "stars": 1205,
+          "hub_url": "https://hub.docker.com/r/linuxserver/jackett",
+          "last_updated": "2026-11-29T11:04:23.078947Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-jackett",
+          "stars": 481,
+          "forks": 116,
+          "issues": 0,
+          "updated": "2026-11-25T03:14:25Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -1787,7 +2305,25 @@
           "container": "/data/movies"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 171121251,
+          "pulls_formatted": "171.1M",
+          "stars": 813,
+          "hub_url": "https://hub.docker.com/r/linuxserver/jellyfin",
+          "last_updated": "2026-11-24T22:46:42.834869Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-jellyfin",
+          "stars": 910,
+          "forks": 136,
+          "issues": 5,
+          "updated": "2026-11-29T03:27:00Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -1823,7 +2359,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 19730557,
+          "pulls_formatted": "19.7M",
+          "stars": 187,
+          "hub_url": "https://hub.docker.com/r/linuxserver/kodi-headless",
+          "last_updated": "2020-01-09T18:28:45.328111Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-kodi-headless",
+          "stars": 125,
+          "forks": 43,
+          "issues": 0,
+          "updated": "2026-09-25T05:09:35Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -1863,7 +2417,25 @@
           "container": "/books"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 243024005,
+          "pulls_formatted": "243.0M",
+          "stars": 233,
+          "hub_url": "https://hub.docker.com/r/linuxserver/lazylibrarian",
+          "last_updated": "2026-11-28T22:15:12.467942Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-lazylibrarian",
+          "stars": 120,
+          "forks": 25,
+          "issues": 0,
+          "updated": "2026-11-11T10:59:44Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -1987,7 +2559,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 91953233,
+          "pulls_formatted": "92.0M",
+          "stars": 419,
+          "hub_url": "https://hub.docker.com/r/linuxserver/swag",
+          "last_updated": "2026-11-28T11:49:20.153195Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-swag",
+          "stars": 3764,
+          "forks": 276,
+          "issues": 12,
+          "updated": "2026-11-28T11:37:16Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -2011,7 +2601,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 23394175,
+          "pulls_formatted": "23.4M",
+          "stars": 146,
+          "hub_url": "https://hub.docker.com/r/linuxserver/librespeed",
+          "last_updated": "2026-11-20T10:06:55.42818Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-librespeed",
+          "stars": 109,
+          "forks": 12,
+          "issues": 0,
+          "updated": "2026-11-22T05:31:25Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -2097,7 +2705,25 @@
           "container": "/pictures"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 19686530,
+          "pulls_formatted": "19.7M",
+          "stars": 155,
+          "hub_url": "https://hub.docker.com/r/linuxserver/lychee",
+          "last_updated": "2026-11-26T10:53:53.37928Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-lychee",
+          "stars": 52,
+          "forks": 15,
+          "issues": 1,
+          "updated": "2026-11-12T10:30:45Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -2137,7 +2763,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 420101405,
+          "pulls_formatted": "420.1M",
+          "stars": 413,
+          "hub_url": "https://hub.docker.com/r/linuxserver/mariadb",
+          "last_updated": "2026-11-24T19:24:53.609698Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-mariadb",
+          "stars": 273,
+          "forks": 53,
+          "issues": 0,
+          "updated": "2026-11-28T14:57:43Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -2172,7 +2816,25 @@
           "container": "/minecraft"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 3702936,
+          "pulls_formatted": "3.7M",
+          "stars": 33,
+          "hub_url": "https://hub.docker.com/r/linuxserver/mcmyadmin2",
+          "last_updated": "2019-02-25T23:39:57.973994Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-mcmyadmin2",
+          "stars": 7,
+          "forks": 8,
+          "issues": 0,
+          "updated": "2023-01-28T18:12:43Z",
+          "license": null
+        }
+      }
     },
     {
       "categories": [
@@ -2216,7 +2878,25 @@
           "container": "/downloads"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 74798592,
+          "pulls_formatted": "74.8M",
+          "stars": 140,
+          "hub_url": "https://hub.docker.com/r/linuxserver/medusa",
+          "last_updated": "2026-11-26T23:43:10.378334Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-medusa",
+          "stars": 49,
+          "forks": 13,
+          "issues": 0,
+          "updated": "2026-11-05T21:18:37Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -2250,7 +2930,25 @@
           "container": "/config/.minetest"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 56139655,
+          "pulls_formatted": "56.1M",
+          "stars": 50,
+          "hub_url": "https://hub.docker.com/r/linuxserver/minetest",
+          "last_updated": "2025-01-30T18:34:32.158644Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-minetest",
+          "stars": 51,
+          "forks": 31,
+          "issues": 0,
+          "updated": "2026-10-12T18:45:45Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -2285,7 +2983,17 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 2744780,
+          "pulls_formatted": "2.7M",
+          "stars": 38,
+          "hub_url": "https://hub.docker.com/r/jokobsk/pi.alert",
+          "last_updated": "2025-02-08T00:42:30.508787Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -2317,7 +3025,25 @@
       "restart_policy": "unless-stopped",
       "title": "Minisatip",
       "type": 1,
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 1563831,
+          "pulls_formatted": "1.6M",
+          "stars": 13,
+          "hub_url": "https://hub.docker.com/r/linuxserver/minisatip",
+          "last_updated": "2026-11-28T10:09:51.269186Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-minisatip",
+          "stars": 19,
+          "forks": 6,
+          "issues": 0,
+          "updated": "2026-11-10T07:10:24Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -2344,7 +3070,25 @@
           "container": "/music"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 5274654,
+          "pulls_formatted": "5.3M",
+          "stars": 55,
+          "hub_url": "https://hub.docker.com/r/linuxserver/mstream",
+          "last_updated": "2026-11-25T17:36:32.5182Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-mstream",
+          "stars": 88,
+          "forks": 17,
+          "issues": 0,
+          "updated": "2026-11-11T15:11:28Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -2397,7 +3141,17 @@
           "container": "/opt/murmur/log"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 2706303,
+          "pulls_formatted": "2.7M",
+          "stars": 18,
+          "hub_url": "https://hub.docker.com/r/goofball222/murmur",
+          "last_updated": "2021-06-17T22:41:13.83443Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -2442,7 +3196,25 @@
           "container": "/data"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 11797109,
+          "pulls_formatted": "11.8M",
+          "stars": 73,
+          "hub_url": "https://hub.docker.com/r/linuxserver/musicbrainz",
+          "last_updated": "2021-02-24T00:03:29.302005Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-musicbrainz",
+          "stars": 48,
+          "forks": 20,
+          "issues": 0,
+          "updated": "2023-11-20T17:15:35Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -2478,7 +3250,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 104834141,
+          "pulls_formatted": "104.8M",
+          "stars": 166,
+          "hub_url": "https://hub.docker.com/r/linuxserver/muximux",
+          "last_updated": "2022-10-22T01:47:11.588695Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-muximux",
+          "stars": 19,
+          "forks": 7,
+          "issues": 0,
+          "updated": "2026-09-12T22:30:57Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -2522,7 +3312,25 @@
           "container": "/comics"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 90079325,
+          "pulls_formatted": "90.1M",
+          "stars": 121,
+          "hub_url": "https://hub.docker.com/r/linuxserver/mylar",
+          "last_updated": "2020-12-22T02:39:08.976389Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-mylar",
+          "stars": 17,
+          "forks": 16,
+          "issues": 0,
+          "updated": "2026-01-21T03:15:57Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -2561,7 +3369,25 @@
           "container": "/downloads"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 810195521,
+          "pulls_formatted": "810.2M",
+          "stars": 480,
+          "hub_url": "https://hub.docker.com/r/linuxserver/nzbget",
+          "last_updated": "2026-11-27T23:45:34.846544Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-nzbget",
+          "stars": 191,
+          "forks": 74,
+          "issues": 0,
+          "updated": "2026-11-06T20:57:28Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -2601,7 +3427,25 @@
           "container": "/downloads"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 168437208,
+          "pulls_formatted": "168.4M",
+          "stars": 110,
+          "hub_url": "https://hub.docker.com/r/linuxserver/nzbhydra2",
+          "last_updated": "2026-11-26T04:10:27.87055Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-nzbhydra2",
+          "stars": 90,
+          "forks": 16,
+          "issues": 1,
+          "updated": "2026-11-28T23:33:37Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -2686,7 +3530,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 71870759,
+          "pulls_formatted": "71.9M",
+          "stars": 236,
+          "hub_url": "https://hub.docker.com/r/linuxserver/nginx",
+          "last_updated": "2026-11-26T00:02:57.661967Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-nginx",
+          "stars": 162,
+          "forks": 49,
+          "issues": 1,
+          "updated": "2026-11-12T13:24:06Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -2709,7 +3571,17 @@
       "restart_policy": "always",
       "title": "Nginx Proxy Manager",
       "type": 3,
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 303945802,
+          "pulls_formatted": "303.9M",
+          "stars": 1286,
+          "hub_url": "https://hub.docker.com/r/jc21/nginx-proxy-manager",
+          "last_updated": "2026-11-19T02:58:52.298114Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -2745,7 +3617,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 18669552,
+          "pulls_formatted": "18.7M",
+          "stars": 51,
+          "hub_url": "https://hub.docker.com/r/linuxserver/oscam",
+          "last_updated": "2026-11-20T03:45:41.666871Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-oscam",
+          "stars": 54,
+          "forks": 32,
+          "issues": 0,
+          "updated": "2026-11-09T18:59:55Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -2805,7 +3695,17 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-openvpn-as",
+          "stars": 232,
+          "forks": 87,
+          "issues": 0,
+          "updated": "2026-09-20T05:37:57Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -2973,7 +3873,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 8462404,
+          "pulls_formatted": "8.5M",
+          "stars": 75,
+          "hub_url": "https://hub.docker.com/r/linuxserver/photoshow",
+          "last_updated": "2022-10-14T16:33:58.657598Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-photoshow",
+          "stars": 20,
+          "forks": 6,
+          "issues": 0,
+          "updated": "2025-01-15T17:15:09Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -3006,7 +3924,17 @@
           "container": "/etc/dnsmasq.d"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 1011344495,
+          "pulls_formatted": "1011.3M",
+          "stars": 2969,
+          "hub_url": "https://hub.docker.com/r/pihole/pihole",
+          "last_updated": "2026-11-29T05:03:30.764931Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -3041,7 +3969,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 37178702,
+          "pulls_formatted": "37.2M",
+          "stars": 229,
+          "hub_url": "https://hub.docker.com/r/linuxserver/piwigo",
+          "last_updated": "2026-11-28T22:26:06.038689Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-piwigo",
+          "stars": 148,
+          "forks": 33,
+          "issues": 0,
+          "updated": "2026-11-09T19:14:52Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -3089,7 +4035,25 @@
           "container": "/movies"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 913466207,
+          "pulls_formatted": "913.5M",
+          "stars": 2169,
+          "hub_url": "https://hub.docker.com/r/linuxserver/plex",
+          "last_updated": "2026-11-23T21:22:13.000647Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-plex",
+          "stars": 1446,
+          "forks": 225,
+          "issues": 3,
+          "updated": "2026-11-19T19:34:34Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -3131,7 +4095,17 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-plexrequests",
+          "stars": 10,
+          "forks": 8,
+          "issues": 0,
+          "updated": "2023-01-28T18:12:43Z",
+          "license": null
+        }
+      }
     },
     {
       "categories": [
@@ -3172,7 +4146,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 4955788,
+          "pulls_formatted": "5.0M",
+          "stars": 84,
+          "hub_url": "https://hub.docker.com/r/linuxserver/projectsend",
+          "last_updated": "2026-11-20T10:21:04.858328Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-projectsend",
+          "stars": 96,
+          "forks": 27,
+          "issues": 0,
+          "updated": "2026-11-29T03:26:54Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -3199,7 +4191,17 @@
           "container": "/root"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 2332325,
+          "pulls_formatted": "2.3M",
+          "stars": 23,
+          "hub_url": "https://hub.docker.com/r/shenxn/protonmail-bridge",
+          "last_updated": "2025-04-02T01:17:04.692904Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -3274,7 +4276,25 @@
           "container": "/data"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 7898214,
+          "pulls_formatted": "7.9M",
+          "stars": 83,
+          "hub_url": "https://hub.docker.com/r/linuxserver/pydio",
+          "last_updated": "2021-04-01T16:29:16.876928Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-pydio",
+          "stars": 30,
+          "forks": 12,
+          "issues": 0,
+          "updated": "2025-01-15T17:25:55Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -3315,7 +4335,25 @@
           "container": "/downloads"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 349654738,
+          "pulls_formatted": "349.7M",
+          "stars": 1690,
+          "hub_url": "https://hub.docker.com/r/linuxserver/qbittorrent",
+          "last_updated": "2026-11-24T16:45:28.118513Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-qbittorrent",
+          "stars": 1791,
+          "forks": 204,
+          "issues": 2,
+          "updated": "2026-11-29T03:26:54Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -3350,7 +4388,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 6786017,
+          "pulls_formatted": "6.8M",
+          "stars": 38,
+          "hub_url": "https://hub.docker.com/r/linuxserver/quassel-core",
+          "last_updated": "2024-12-26T19:04:00.445457Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-quassel-core",
+          "stars": 28,
+          "forks": 16,
+          "issues": 0,
+          "updated": "2026-08-18T02:26:29Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -3433,7 +4489,17 @@
           "container": "/usr/src/app"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 6039154,
+          "pulls_formatted": "6.0M",
+          "stars": 61,
+          "hub_url": "https://hub.docker.com/r/amruthpillai/reactive-resume",
+          "last_updated": "2026-11-27T21:45:22.818396Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -3474,7 +4540,25 @@
           "container": "/downloads"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 65235648,
+          "pulls_formatted": "65.2M",
+          "stars": 252,
+          "hub_url": "https://hub.docker.com/r/linuxserver/resilio-sync",
+          "last_updated": "2026-11-24T07:11:06.33633Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-resilio-sync",
+          "stars": 203,
+          "forks": 32,
+          "issues": 0,
+          "updated": "2026-11-19T15:42:09Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -3515,7 +4599,25 @@
           "container": "/downloads"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 154361158,
+          "pulls_formatted": "154.4M",
+          "stars": 185,
+          "hub_url": "https://hub.docker.com/r/linuxserver/rutorrent",
+          "last_updated": "2021-04-08T19:30:22.464169Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-rutorrent",
+          "stars": 150,
+          "forks": 85,
+          "issues": 0,
+          "updated": "2026-09-25T05:03:07Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -3559,7 +4661,25 @@
           "container": "/incomplete-downloads"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 721678997,
+          "pulls_formatted": "721.7M",
+          "stars": 675,
+          "hub_url": "https://hub.docker.com/r/linuxserver/sabnzbd",
+          "last_updated": "2026-11-27T19:34:57.181643Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-sabnzbd",
+          "stars": 370,
+          "forks": 69,
+          "issues": 2,
+          "updated": "2026-11-22T18:53:22Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -3603,7 +4723,25 @@
           "container": "/tv"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 47000568,
+          "pulls_formatted": "47.0M",
+          "stars": 59,
+          "hub_url": "https://hub.docker.com/r/linuxserver/sickchill",
+          "last_updated": "2025-07-10T18:57:05.328611Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-sickchill",
+          "stars": 35,
+          "forks": 12,
+          "issues": 0,
+          "updated": "2026-08-18T15:58:25Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -3647,7 +4785,25 @@
           "container": "/downloads"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 1441260,
+          "pulls_formatted": "1.4M",
+          "stars": 45,
+          "hub_url": "https://hub.docker.com/r/linuxserver/sickgear",
+          "last_updated": "2026-11-29T00:40:48.763291Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-sickgear",
+          "stars": 12,
+          "forks": 5,
+          "issues": 0,
+          "updated": "2026-11-09T18:47:08Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -3687,7 +4843,25 @@
           "container": "/data"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 88855998,
+          "pulls_formatted": "88.9M",
+          "stars": 258,
+          "hub_url": "https://hub.docker.com/r/linuxserver/smokeping",
+          "last_updated": "2026-11-25T04:04:50.650826Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-smokeping",
+          "stars": 433,
+          "forks": 100,
+          "issues": 2,
+          "updated": "2026-11-25T19:58:06Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -3791,7 +4965,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 990995471,
+          "pulls_formatted": "991.0M",
+          "stars": 435,
+          "hub_url": "https://hub.docker.com/r/linuxserver/tautulli",
+          "last_updated": "2026-11-29T02:35:52.403Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-tautulli",
+          "stars": 247,
+          "forks": 35,
+          "issues": 0,
+          "updated": "2026-11-27T12:17:01Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -3826,7 +5018,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 12356702,
+          "pulls_formatted": "12.4M",
+          "stars": 66,
+          "hub_url": "https://hub.docker.com/r/linuxserver/thelounge",
+          "last_updated": "2026-11-17T11:40:08.377092Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-thelounge",
+          "stars": 37,
+          "forks": 14,
+          "issues": 0,
+          "updated": "2026-11-10T10:32:02Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -3850,7 +5060,17 @@
           "container": "/var/lib/tiddlywiki"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 3423295,
+          "pulls_formatted": "3.4M",
+          "stars": 28,
+          "hub_url": "https://hub.docker.com/r/mazzolino/tiddlywiki",
+          "last_updated": "2020-09-05T21:18:15.332615Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -3885,7 +5105,17 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 1295529,
+          "pulls_formatted": "1.3M",
+          "stars": 8,
+          "hub_url": "https://hub.docker.com/r/lunik1/tt-rss",
+          "last_updated": "2021-07-28T10:22:59.660354Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -3928,7 +5158,25 @@
           "container": "/watch"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 538850577,
+          "pulls_formatted": "538.9M",
+          "stars": 1444,
+          "hub_url": "https://hub.docker.com/r/linuxserver/transmission",
+          "last_updated": "2026-11-24T20:52:41.679811Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-transmission",
+          "stars": 745,
+          "forks": 204,
+          "issues": 2,
+          "updated": "2026-11-29T03:28:19Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -3990,7 +5238,17 @@
           "container": "/etc/localtime"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 396264656,
+          "pulls_formatted": "396.3M",
+          "stars": 660,
+          "hub_url": "https://hub.docker.com/r/haugene/transmission-openvpn",
+          "last_updated": "2026-11-11T13:19:06.312875Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -4030,7 +5288,25 @@
           "container": "/recordings"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 86987802,
+          "pulls_formatted": "87.0M",
+          "stars": 331,
+          "hub_url": "https://hub.docker.com/r/linuxserver/tvheadend",
+          "last_updated": "2026-10-17T18:19:59.354942Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-tvheadend",
+          "stars": 215,
+          "forks": 93,
+          "issues": 4,
+          "updated": "2026-11-15T19:22:59Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -4077,7 +5353,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 135624234,
+          "pulls_formatted": "135.6M",
+          "stars": 282,
+          "hub_url": "https://hub.docker.com/r/linuxserver/ubooquity",
+          "last_updated": "2026-11-25T05:14:51.642588Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-ubooquity",
+          "stars": 116,
+          "forks": 18,
+          "issues": 0,
+          "updated": "2026-11-11T03:03:36Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -4120,7 +5414,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 341943509,
+          "pulls_formatted": "341.9M",
+          "stars": 801,
+          "hub_url": "https://hub.docker.com/r/linuxserver/unifi-controller",
+          "last_updated": "2024-01-01T18:36:36.013788Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-unifi-controller",
+          "stars": 867,
+          "forks": 116,
+          "issues": 0,
+          "updated": "2026-11-19T21:16:35Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -4142,7 +5454,17 @@
           "container": "/var/run/docker.sock"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 8256214663,
+          "pulls_formatted": "8256.2M",
+          "stars": 1243,
+          "hub_url": "https://hub.docker.com/r/containrrr/watchtower",
+          "last_updated": "2024-01-03T11:29:04.187936Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -4179,7 +5501,25 @@
           "container": "/data"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 12105488,
+          "pulls_formatted": "12.1M",
+          "stars": 38,
+          "hub_url": "https://hub.docker.com/r/linuxserver/webgrabplus",
+          "last_updated": "2026-11-12T17:06:30.095984Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-webgrabplus",
+          "stars": 31,
+          "forks": 18,
+          "issues": 1,
+          "updated": "2026-11-17T21:17:08Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -4202,7 +5542,17 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 20631704,
+          "pulls_formatted": "20.6M",
+          "stars": 44,
+          "hub_url": "https://hub.docker.com/r/benbusby/whoogle-search",
+          "last_updated": "2026-04-15T00:58:00.555208Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -4230,7 +5580,25 @@
           "container": "/data"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 7169075,
+          "pulls_formatted": "7.2M",
+          "stars": 101,
+          "hub_url": "https://hub.docker.com/r/linuxserver/wikijs",
+          "last_updated": "2026-11-27T22:15:21.726177Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-wikijs",
+          "stars": 101,
+          "forks": 18,
+          "issues": 0,
+          "updated": "2026-11-06T19:59:19Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -4257,7 +5625,17 @@
           "container": "/var/run/docker.sock"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 22065236,
+          "pulls_formatted": "22.1M",
+          "stars": 75,
+          "hub_url": "https://hub.docker.com/r/selfhostedpro/yacht",
+          "last_updated": "2026-09-02T18:38:54.485833Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -4297,7 +5675,17 @@
           "container": "/var/run/docker.sock"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 369632456,
+          "pulls_formatted": "369.6M",
+          "stars": 152,
+          "hub_url": "https://hub.docker.com/r/amir20/dozzle",
+          "last_updated": "2026-11-28T21:32:43.866047Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -4538,7 +5926,17 @@
       "restart_policy": "always",
       "title": "Netbox",
       "type": 1,
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 61892126,
+          "pulls_formatted": "61.9M",
+          "stars": 221,
+          "hub_url": "https://hub.docker.com/r/netboxcommunity/netbox",
+          "last_updated": "2026-11-27T15:36:06.215939Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -4655,7 +6053,17 @@
       "restart_policy": "always",
       "title": "Cryptofolio",
       "type": 1,
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 223420,
+          "pulls_formatted": "223.4K",
+          "stars": 17,
+          "hub_url": "https://hub.docker.com/r/xtrendence/cryptofolio",
+          "last_updated": "2021-09-08T08:00:42.075431Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -4692,7 +6100,17 @@
           "container": "/datastore"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 12167850,
+          "pulls_formatted": "12.2M",
+          "stars": 100,
+          "hub_url": "https://hub.docker.com/r/dgtlmoon/changedetection.io",
+          "last_updated": "2026-11-29T13:39:23.640105Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -4719,7 +6137,17 @@
           "container": "/resources"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 17191,
+          "pulls_formatted": "17.2K",
+          "stars": 5,
+          "hub_url": "https://hub.docker.com/r/cloudogu/reveal.js",
+          "last_updated": "2025-12-19T09:58:32.572116Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -4742,7 +6170,17 @@
           "container": "/app"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 51478062,
+          "pulls_formatted": "51.5M",
+          "stars": 29,
+          "hub_url": "https://hub.docker.com/r/statping/statping",
+          "last_updated": "2020-12-20T13:43:21.891564Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -4765,7 +6203,17 @@
           "container": "/app"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 614024,
+          "pulls_formatted": "614.0K",
+          "stars": 14,
+          "hub_url": "https://hub.docker.com/r/upshift/nut-upsd",
+          "last_updated": "2022-04-27T18:37:14.609363Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -4836,7 +6284,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 4976395,
+          "pulls_formatted": "5.0M",
+          "stars": 231,
+          "hub_url": "https://hub.docker.com/r/linuxserver/webtop",
+          "last_updated": "2026-11-24T16:07:14.487783Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-webtop",
+          "stars": 4528,
+          "forks": 390,
+          "issues": 6,
+          "updated": "2026-11-29T11:46:06Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -7055,7 +8521,17 @@
           "container": "/app/audio"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 29488399,
+          "pulls_formatted": "29.5M",
+          "stars": 121,
+          "hub_url": "https://hub.docker.com/r/tzahi12345/youtubedl-material",
+          "last_updated": "2025-03-18T05:01:29.708584Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -7090,7 +8566,25 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/xneo1/portainer_templates/"
+      "maintainer": " https://github.com/xneo1/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 10961087,
+          "pulls_formatted": "11.0M",
+          "stars": 45,
+          "hub_url": "https://hub.docker.com/r/linuxserver/znc",
+          "last_updated": "2026-11-13T10:02:44.346724Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-znc",
+          "stars": 33,
+          "forks": 22,
+          "issues": 0,
+          "updated": "2026-10-30T08:52:37Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "type": 1,
@@ -7110,7 +8604,17 @@
           "container": "/var/lib/registry"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 1800618907,
+          "pulls_formatted": "1800.6M",
+          "stars": 4202,
+          "hub_url": "https://hub.docker.com/_/registry",
+          "last_updated": "2026-11-11T23:38:25.595356Z",
+          "is_official": true
+        }
+      }
     },
     {
       "type": 1,
@@ -7137,7 +8641,17 @@
           "preset": true
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 1800618907,
+          "pulls_formatted": "1800.6M",
+          "stars": 4202,
+          "hub_url": "https://hub.docker.com/_/registry",
+          "last_updated": "2026-11-11T23:38:25.595356Z",
+          "is_official": true
+        }
+      }
     },
     {
       "type": 1,
@@ -7151,7 +8665,17 @@
       "image": "ubuntu:latest",
       "interactive": true,
       "command": "/bin/bash",
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 10215527291,
+          "pulls_formatted": "10215.5M",
+          "stars": 17883,
+          "hub_url": "https://hub.docker.com/_/ubuntu",
+          "last_updated": "2026-11-23T22:04:53.714209Z",
+          "is_official": true
+        }
+      }
     },
     {
       "type": 1,
@@ -7165,7 +8689,17 @@
       "image": "node:latest",
       "interactive": true,
       "command": "/bin/bash",
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 7548435422,
+          "pulls_formatted": "7548.4M",
+          "stars": 14215,
+          "hub_url": "https://hub.docker.com/_/node",
+          "last_updated": "2026-11-27T20:40:03.234335Z",
+          "is_official": true
+        }
+      }
     },
     {
       "type": 1,
@@ -7185,7 +8719,17 @@
           "container": "/usr/local/apache2/htdocs/"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 4763318201,
+          "pulls_formatted": "4763.3M",
+          "stars": 4933,
+          "hub_url": "https://hub.docker.com/_/httpd",
+          "last_updated": "2026-11-25T04:52:45.955789Z",
+          "is_official": true
+        }
+      }
     },
     {
       "type": 1,
@@ -7205,7 +8749,17 @@
           "container": "/data"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 785758899,
+          "pulls_formatted": "785.8M",
+          "stars": 997,
+          "hub_url": "https://hub.docker.com/_/caddy",
+          "last_updated": "2026-11-23T05:52:50.271173Z",
+          "is_official": true
+        }
+      }
     },
     {
       "type": 1,
@@ -7236,7 +8790,17 @@
           "container": "/var/lib/mysql"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 184320796,
+          "pulls_formatted": "184.3M",
+          "stars": 1036,
+          "hub_url": "https://hub.docker.com/r/mysql/mysql-server",
+          "last_updated": "2023-01-18T06:08:58.278163Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -7266,7 +8830,17 @@
           "container": "/var/lib/postgresql/data"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 12807018955,
+          "pulls_formatted": "12807.0M",
+          "stars": 15062,
+          "hub_url": "https://hub.docker.com/_/postgres",
+          "last_updated": "2026-11-29T01:07:38.786446Z",
+          "is_official": true
+        }
+      }
     },
     {
       "type": 1,
@@ -7286,7 +8860,17 @@
           "container": "/data/db"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 4949445170,
+          "pulls_formatted": "4949.4M",
+          "stars": 10760,
+          "hub_url": "https://hub.docker.com/_/mongo",
+          "last_updated": "2026-11-20T06:08:12.707203Z",
+          "is_official": true
+        }
+      }
     },
     {
       "type": 1,
@@ -7307,7 +8891,17 @@
           "container": "/data"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 20567247,
+          "pulls_formatted": "20.6M",
+          "stars": 230,
+          "hub_url": "https://hub.docker.com/_/crate",
+          "last_updated": "2026-11-16T19:38:37.01848Z",
+          "is_official": true
+        }
+      }
     },
     {
       "type": 1,
@@ -7358,7 +8952,17 @@
           "container": "/var/opt/gitlab"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 392931707,
+          "pulls_formatted": "392.9M",
+          "stars": 4473,
+          "hub_url": "https://hub.docker.com/r/gitlab/gitlab-ce",
+          "last_updated": "2026-11-29T02:20:36.79662Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -7426,7 +9030,17 @@
           "container": "/usr/src/app/localMetadata"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 6470175,
+          "pulls_formatted": "6.5M",
+          "stars": 105,
+          "hub_url": "https://hub.docker.com/r/scality/s3server",
+          "last_updated": "2018-01-10T21:12:19.102612Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -7505,7 +9119,17 @@
           "container": "/opt/solr/mydata"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 359310794,
+          "pulls_formatted": "359.3M",
+          "stars": 1010,
+          "hub_url": "https://hub.docker.com/_/solr",
+          "last_updated": "2026-11-20T19:15:40.439505Z",
+          "is_official": true
+        }
+      }
     },
     {
       "type": 1,
@@ -7525,7 +9149,17 @@
           "container": "/data"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 11801058739,
+          "pulls_formatted": "11801.1M",
+          "stars": 13637,
+          "hub_url": "https://hub.docker.com/_/redis",
+          "last_updated": "2026-11-27T03:06:28.201513Z",
+          "is_official": true
+        }
+      }
     },
     {
       "type": 2,
@@ -7594,7 +9228,17 @@
           "container": "/var/lib/rabbitmq"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 3932890136,
+          "pulls_formatted": "3932.9M",
+          "stars": 5375,
+          "hub_url": "https://hub.docker.com/_/rabbitmq",
+          "last_updated": "2026-11-28T08:53:48.562066Z",
+          "is_official": true
+        }
+      }
     },
     {
       "type": 1,
@@ -7625,7 +9269,17 @@
           "container": "/var/www/html"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 89003328,
+          "pulls_formatted": "89.0M",
+          "stars": 478,
+          "hub_url": "https://hub.docker.com/_/joomla",
+          "last_updated": "2026-11-27T06:46:20.453279Z",
+          "is_official": true
+        }
+      }
     },
     {
       "type": 1,
@@ -7645,7 +9299,17 @@
           "container": "/var/www/html"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 212063115,
+          "pulls_formatted": "212.1M",
+          "stars": 1088,
+          "hub_url": "https://hub.docker.com/_/drupal",
+          "last_updated": "2026-11-26T04:18:59.851249Z",
+          "is_official": true
+        }
+      }
     },
     {
       "type": 1,
@@ -7666,7 +9330,17 @@
           "container": "/data"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 8405128,
+          "pulls_formatted": "8.4M",
+          "stars": 102,
+          "hub_url": "https://hub.docker.com/_/plone",
+          "last_updated": "2024-09-27T14:04:20.031759Z",
+          "is_official": true
+        }
+      }
     },
     {
       "type": 1,
@@ -7697,7 +9371,17 @@
           "bind": "/var/run/docker.sock"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 10909155,
+          "pulls_formatted": "10.9M",
+          "stars": 23,
+          "hub_url": "https://hub.docker.com/r/sematext/sematext-agent-docker",
+          "last_updated": "2019-07-15T11:49:22.585097Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -7732,7 +9416,17 @@
           "readonly": true
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 11324550703,
+          "pulls_formatted": "11324.6M",
+          "stars": 175,
+          "hub_url": "https://hub.docker.com/r/datadog/agent",
+          "last_updated": "2026-11-27T13:20:50.088222Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -7753,7 +9447,17 @@
           "container": "/var/jenkins_home"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 5015712811,
+          "pulls_formatted": "5015.7M",
+          "stars": 4260,
+          "hub_url": "https://hub.docker.com/r/jenkins/jenkins",
+          "last_updated": "2026-11-25T17:17:59.53785Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -7774,7 +9478,17 @@
           "container": "/usr/src/redmine/files"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 76000302,
+          "pulls_formatted": "76.0M",
+          "stars": 1268,
+          "hub_url": "https://hub.docker.com/_/redmine",
+          "last_updated": "2026-11-28T21:49:34.426413Z",
+          "is_official": true
+        }
+      }
     },
     {
       "type": 1,
@@ -7797,7 +9511,17 @@
         "8080/tcp",
         "8443/tcp"
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 2178685,
+          "pulls_formatted": "2.2M",
+          "stars": 58,
+          "hub_url": "https://hub.docker.com/r/ortussolutions/commandbox",
+          "last_updated": "2026-11-21T14:49:47.417717Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -7838,7 +9562,17 @@
           "container": "/app/includes/shared/media"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 64246,
+          "pulls_formatted": "64.2K",
+          "stars": 5,
+          "hub_url": "https://hub.docker.com/r/ortussolutions/contentbox",
+          "last_updated": "2024-01-12T23:30:05.480235Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -7878,7 +9612,17 @@
           "description": "Image build cache path. Generally set to <data dir> + '/home/dokku'"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 449436,
+          "pulls_formatted": "449.4K",
+          "stars": 15,
+          "hub_url": "https://hub.docker.com/r/dokku/dokku",
+          "last_updated": "2026-10-30T01:58:01.611216Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -7928,7 +9672,17 @@
           "container": "/var/log/opcrouter"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 118755,
+          "pulls_formatted": "118.8K",
+          "stars": 6,
+          "hub_url": "https://hub.docker.com/r/opcrouter/runtime",
+          "last_updated": "2026-11-05T08:07:41.79853Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -7949,7 +9703,17 @@
           "container": "/licsrv/licenses"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 5360,
+          "pulls_formatted": "5.4K",
+          "stars": 0,
+          "hub_url": "https://hub.docker.com/r/softingindustrial/floating-license-server",
+          "last_updated": "2022-05-11T05:58:49.671894Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -7966,7 +9730,17 @@
         "8099/tcp",
         "4897/tcp"
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 15295,
+          "pulls_formatted": "15.3K",
+          "stars": 2,
+          "hub_url": "https://hub.docker.com/r/softingindustrial/edgeconnector-modbus",
+          "last_updated": "2025-07-31T09:59:35.522675Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -7983,7 +9757,17 @@
         "8099/tcp",
         "4897/tcp"
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 18574,
+          "pulls_formatted": "18.6K",
+          "stars": 3,
+          "hub_url": "https://hub.docker.com/r/softingindustrial/edgeconnector-840d",
+          "last_updated": "2025-07-31T09:54:23.316355Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -8000,7 +9784,17 @@
         "8099/tcp",
         "4897/tcp"
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 30486,
+          "pulls_formatted": "30.5K",
+          "stars": 8,
+          "hub_url": "https://hub.docker.com/r/softingindustrial/edgeconnector-siemens",
+          "last_updated": "2025-07-31T10:33:30.808956Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -8031,7 +9825,17 @@
           "container": "/mqtt"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 5262,
+          "pulls_formatted": "5.3K",
+          "stars": 0,
+          "hub_url": "https://hub.docker.com/r/softingindustrial/edgeconnector-fanuc-cnc",
+          "last_updated": "2025-07-31T10:35:55.703461Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -8062,7 +9866,17 @@
           "container": "/mqtt"
         }
       ],
-      "maintainer": " https://github.com/portainer/templates/"
+      "maintainer": " https://github.com/portainer/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 8781,
+          "pulls_formatted": "8.8K",
+          "stars": 1,
+          "hub_url": "https://hub.docker.com/r/softingindustrial/edgeaggregator",
+          "last_updated": "2025-07-31T09:56:49.723897Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 2,
@@ -8430,7 +10244,25 @@
         }
       ],
       "maintainer": " https://github.com/dnburgess/self-hosted-template/",
-      "categories": []
+      "categories": [],
+      "metadata": {
+        "docker": {
+          "pulls": 14514515,
+          "pulls_formatted": "14.5M",
+          "stars": 21,
+          "hub_url": "https://hub.docker.com/r/linuxserver/libresonic",
+          "last_updated": "2019-04-29T01:20:01.707932Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-libresonic",
+          "stars": 10,
+          "forks": 4,
+          "issues": 0,
+          "updated": "2023-01-28T18:12:44Z",
+          "license": null
+        }
+      }
     },
     {
       "category": [
@@ -8468,7 +10300,25 @@
         }
       ],
       "maintainer": " https://github.com/dnburgess/self-hosted-template/",
-      "categories": []
+      "categories": [],
+      "metadata": {
+        "docker": {
+          "pulls": 6786017,
+          "pulls_formatted": "6.8M",
+          "stars": 38,
+          "hub_url": "https://hub.docker.com/r/linuxserver/quassel-core",
+          "last_updated": "2024-12-26T19:04:00.445457Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-quassel-core",
+          "stars": 28,
+          "forks": 16,
+          "issues": 0,
+          "updated": "2026-08-18T02:26:29Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "category": [
@@ -8513,7 +10363,17 @@
         }
       ],
       "maintainer": " https://github.com/dnburgess/self-hosted-template/",
-      "categories": []
+      "categories": [],
+      "metadata": {
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-openvpn-as",
+          "stars": 232,
+          "forks": 87,
+          "issues": 0,
+          "updated": "2026-09-20T05:37:57Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "category": [
@@ -8556,7 +10416,25 @@
         }
       ],
       "maintainer": " https://github.com/dnburgess/self-hosted-template/",
-      "categories": []
+      "categories": [],
+      "metadata": {
+        "docker": {
+          "pulls": 359263798,
+          "pulls_formatted": "359.3M",
+          "stars": 124,
+          "hub_url": "https://hub.docker.com/r/linuxserver/hydra2",
+          "last_updated": "2020-11-02T20:28:05.550466Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-hydra2",
+          "stars": 27,
+          "forks": 7,
+          "issues": 0,
+          "updated": "2026-10-24T14:03:27Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "category": [
@@ -8631,7 +10509,25 @@
         }
       ],
       "maintainer": " https://github.com/dnburgess/self-hosted-template/",
-      "categories": []
+      "categories": [],
+      "metadata": {
+        "docker": {
+          "pulls": 412563444,
+          "pulls_formatted": "412.6M",
+          "stars": 602,
+          "hub_url": "https://hub.docker.com/r/linuxserver/letsencrypt",
+          "last_updated": "2024-07-26T09:10:07.143208Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-letsencrypt",
+          "stars": 711,
+          "forks": 164,
+          "issues": 0,
+          "updated": "2026-11-19T20:08:20Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -8657,7 +10553,17 @@
           "container": "/home/alpine/downloads"
         }
       ],
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 30220,
+          "pulls_formatted": "30.2K",
+          "stars": 4,
+          "hub_url": "https://hub.docker.com/r/novaspirit/alpine_xfce4_novnc",
+          "last_updated": "2026-07-20T03:12:48.967388Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -8695,7 +10601,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://httpd.apache.org/\" target=\"_blank\">https://httpd.apache.org/</a><br><b>Official Docker Documentation: </b><a href=\"https://hub.docker.com/_/httpd\" target=\"_blank\">https://hub.docker.com/_/httpd</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 4763318201,
+          "pulls_formatted": "4763.3M",
+          "stars": 4933,
+          "hub_url": "https://hub.docker.com/_/httpd",
+          "last_updated": "2026-11-25T04:52:45.955789Z",
+          "is_official": true
+        }
+      }
     },
     {
       "categories": [
@@ -8741,7 +10657,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://github.com/JustArchiNET/ArchiSteamFarm/\" target=\"_blank\">https://github.com/JustArchiNET/ArchiSteamFarm/</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Docker/\" target=\"_blank\">https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Docker/</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 8637996,
+          "pulls_formatted": "8.6M",
+          "stars": 108,
+          "hub_url": "https://hub.docker.com/r/justarchi/archisteamfarm",
+          "last_updated": "2026-11-29T12:43:30.965124Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -8793,7 +10719,17 @@
           "container": "/data"
         }
       ],
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 14966952,
+          "pulls_formatted": "15.0M",
+          "stars": 99,
+          "hub_url": "https://hub.docker.com/r/archivebox/archivebox",
+          "last_updated": "2026-11-29T06:04:36.406667Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -8838,7 +10774,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://github.com/hurlenko/aria2-ariang-docker\" target=\"_blank\">https://github.com/hurlenko/aria2-ariang-docker</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/hurlenko/aria2-ariang-docker\" target=\"_blank\">https://github.com/hurlenko/aria2-ariang-docker</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 1123990,
+          "pulls_formatted": "1.1M",
+          "stars": 44,
+          "hub_url": "https://hub.docker.com/r/hurlenko/aria2-ariang",
+          "last_updated": "2026-10-06T03:31:40.919651Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -8870,7 +10816,17 @@
       "title": "Chrony NTP",
       "type": 1,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://github.com/cturra/docker-ntp\" target=\"_blank\">https://github.com/cturra/docker-ntp</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/cturra/docker-ntp/blob/main/README.md\" target=\"_blank\">https://github.com/cturra/docker-ntp/blob/main/README.md</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 13579999,
+          "pulls_formatted": "13.6M",
+          "stars": 90,
+          "hub_url": "https://hub.docker.com/r/cturra/ntp",
+          "last_updated": "2025-11-30T00:36:59.366716Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -8907,7 +10863,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://docs.clamav.net/\" target=\"_blank\">https://docs.clamav.net/</a><br><b>Official Docker Documentation: </b><a href=\"https://hub.docker.com/r/mkodockx/docker-clamav\" target=\"_blank\">https://hub.docker.com/r/mkodockx/docker-clamav</a><br><br><h3><b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/tools/install_clamav.sh\" target=\"_blank\">Pre-installation script</a> must be RAN before you install: </b>wget -qO- https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/tools/install_clamav.sh | bash</h3><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 192840174,
+          "pulls_formatted": "192.8M",
+          "stars": 42,
+          "hub_url": "https://hub.docker.com/r/mkodockx/docker-clamav",
+          "last_updated": "2022-10-04T22:32:00.93466Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -8940,7 +10906,17 @@
       "title": "Cloudflare DDNS",
       "type": 1,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://www.cloudflare.com/en-gb/learning/dns/glossary/dynamic-dns/\" target=\"_blank\">https://www.cloudflare.com/en-gb/learning/dns/glossary/dynamic-dns/</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/favonia/cloudflare-ddns/\" target=\"_blank\">https://github.com/favonia/cloudflare-ddns/</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 14693525,
+          "pulls_formatted": "14.7M",
+          "stars": 40,
+          "hub_url": "https://hub.docker.com/r/favonia/cloudflare-ddns",
+          "last_updated": "2026-11-27T01:20:29.362974Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -8996,7 +10972,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/docs/davinci.md\" target=\"_blank\">https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/docs/davinci.md</a><br><b>Official Docker Documentation: </b><a href=\"https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/docs/davinci.md\" target=\"_blank\">https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/docs/davinci.md</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 12807018955,
+          "pulls_formatted": "12807.0M",
+          "stars": 15062,
+          "hub_url": "https://hub.docker.com/_/postgres",
+          "last_updated": "2026-11-29T01:07:38.786446Z",
+          "is_official": true
+        }
+      }
     },
     {
       "categories": [
@@ -9030,7 +11016,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://mosquitto.org/\" target=\"_blank\">https://mosquitto.org/</a><br><b>Official Docker Documentation: </b><a href=\"https://mosquitto.org/\" target=\"_blank\">https://mosquitto.org/</a><br><br><h3><b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/tools/install_mosquitto.sh\" target=\"_blank\">Pre-installation script</a> must be RAN before you install: </b>wget -qO- https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/tools/install_mosquitto.sh | bash</h3><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 700656534,
+          "pulls_formatted": "700.7M",
+          "stars": 1391,
+          "hub_url": "https://hub.docker.com/_/eclipse-mosquitto",
+          "last_updated": "2026-11-17T19:02:12.575554Z",
+          "is_official": true
+        }
+      }
     },
     {
       "categories": [
@@ -9063,7 +11059,17 @@
           "container": "/config/settings.json"
         }
       ],
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 202996752,
+          "pulls_formatted": "203.0M",
+          "stars": 623,
+          "hub_url": "https://hub.docker.com/r/filebrowser/filebrowser",
+          "last_updated": "2026-07-27T20:03:12.789449Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -9108,7 +11114,17 @@
           "container": "/config/settings.json"
         }
       ],
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 202996752,
+          "pulls_formatted": "203.0M",
+          "stars": 623,
+          "hub_url": "https://hub.docker.com/r/filebrowser/filebrowser",
+          "last_updated": "2026-07-27T20:03:12.789449Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -9144,7 +11160,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://github.com/pawelmalak/flame\" target=\"_blank\">https://github.com/pawelmalak/flame</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/pawelmalak/flame#with-docker-recommended\" target=\"_blank\">https://github.com/pawelmalak/flame#with-docker-recommended</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 11762828,
+          "pulls_formatted": "11.8M",
+          "stars": 127,
+          "hub_url": "https://hub.docker.com/r/pawelmalak/flame",
+          "last_updated": "2026-04-24T17:20:59.928544Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -9232,7 +11258,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://foundryvtt.com/\" target=\"_blank\">https://foundryvtt.com/</a><br><b>Official Docker Documentation: </b><a href=\"https://hub.docker.com/r/felddy/foundryvtt\" target=\"_blank\">https://hub.docker.com/r/felddy/foundryvtt</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 31158898,
+          "pulls_formatted": "31.2M",
+          "stars": 97,
+          "hub_url": "https://hub.docker.com/r/felddy/foundryvtt",
+          "last_updated": "2026-11-21T00:09:26.046558Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -9250,7 +11286,17 @@
       "title": "Go-Socks5-Proxy",
       "type": 1,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://hub.docker.com/r/serjs/go-socks5-proxy\" target=\"_blank\">https://hub.docker.com/r/serjs/go-socks5-proxy</a><br><b>Official Docker Documentation: </b><a href=\"https://hub.docker.com/r/serjs/go-socks5-proxy\" target=\"_blank\">https://hub.docker.com/r/serjs/go-socks5-proxy</a><br><br><br><b>Youtube Video: </b><a href=https://www.youtube.com/watch?v=IWj1-j2QWvo target=\"_blank\">Novaspirit Tech - Route Docker Traffic Through VPN Container</a><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 20654332,
+          "pulls_formatted": "20.7M",
+          "stars": 130,
+          "hub_url": "https://hub.docker.com/r/serjs/go-socks5-proxy",
+          "last_updated": "2025-10-09T15:53:36.185889Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -9292,7 +11338,17 @@
           "container": "/app/data"
         }
       ],
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 1615493,
+          "pulls_formatted": "1.6M",
+          "stars": 3,
+          "hub_url": "https://hub.docker.com/r/gotify/server-arm7",
+          "last_updated": "2026-09-15T18:44:43.07047Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -9356,7 +11412,17 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://www.home-assistant.io/\" target=\"_blank\">https://www.home-assistant.io/</a><br><b>Official Docker Documentation: </b><a href=\"https://www.home-assistant.io/installation/raspberrypi#install-home-assistant-container\" target=\"_blank\">https://www.home-assistant.io/installation/raspberrypi#install-home-assistant-container</a><br><br><br>",
       "maintainer": " https://github.com/novaspirit/pi-hosted/",
-      "categories": []
+      "categories": [],
+      "metadata": {
+        "docker": {
+          "pulls": 809777573,
+          "pulls_formatted": "809.8M",
+          "stars": 3364,
+          "hub_url": "https://hub.docker.com/r/homeassistant/home-assistant",
+          "last_updated": "2026-11-29T02:28:48.470853Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -9406,7 +11472,17 @@
           "container": "/homebridge"
         }
       ],
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 15943157,
+          "pulls_formatted": "15.9M",
+          "stars": 106,
+          "hub_url": "https://hub.docker.com/r/homebridge/homebridge",
+          "last_updated": "2026-11-29T10:28:49.284262Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -9436,7 +11512,17 @@
           "container": "/etc/influxdb"
         }
       ],
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 1122965568,
+          "pulls_formatted": "1123.0M",
+          "stars": 2016,
+          "hub_url": "https://hub.docker.com/_/influxdb",
+          "last_updated": "2026-11-24T10:21:33.004003Z",
+          "is_official": true
+        }
+      }
     },
     {
       "categories": [
@@ -9472,7 +11558,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://github.com/buanet/ioBroker.docker\" target=\"_blank\">https://github.com/buanet/ioBroker.docker</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/buanet/ioBroker.docker\" target=\"_blank\">https://github.com/buanet/ioBroker.docker</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 32425076,
+          "pulls_formatted": "32.4M",
+          "stars": 169,
+          "hub_url": "https://hub.docker.com/r/buanet/iobroker",
+          "last_updated": "2026-11-26T05:43:50.274965Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -9518,7 +11614,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://my.jdownloader.org/\" target=\"_blank\">https://my.jdownloader.org/</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/jaymoulin/docker-jdownloader\" target=\"_blank\">https://github.com/jaymoulin/docker-jdownloader</a><br><br><br><b>Youtube Video: </b><a href=https://www.youtube.com/watch?v=30MYRgCObu8&list=PL846hFPMqg3jwkxcScD1xw2bKXrJVvarc&index=4 target=\"_blank\">Novaspirit Tech - Installing JDownloader and File Browser On The Pi Docker Server</a><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 53185729,
+          "pulls_formatted": "53.2M",
+          "stars": 133,
+          "hub_url": "https://hub.docker.com/r/jaymoulin/jdownloader",
+          "last_updated": "2025-03-14T16:39:56.342553Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -9555,7 +11661,17 @@
           "readonly": true
         }
       ],
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 1694699,
+          "pulls_formatted": "1.7M",
+          "stars": 22,
+          "hub_url": "https://hub.docker.com/r/hrfee/jfa-go",
+          "last_updated": "2026-06-16T19:30:35.764294Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -9616,7 +11732,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://github.com/gotson/komga\" target=\"_blank\">https://github.com/gotson/komga</a><br><b>Official Docker Documentation: </b><a href=\"https://komga.org/\" target=\"_blank\">https://komga.org/</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 47838453,
+          "pulls_formatted": "47.8M",
+          "stars": 191,
+          "hub_url": "https://hub.docker.com/r/gotson/komga",
+          "last_updated": "2026-11-24T02:37:45.616769Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -9641,7 +11767,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://libreddit.silkky.cloud/\" target=\"_blank\">https://libreddit.silkky.cloud/</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/spikecodes/libreddit#2-docker\" target=\"_blank\">https://github.com/spikecodes/libreddit#2-docker</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 1514777,
+          "pulls_formatted": "1.5M",
+          "stars": 7,
+          "hub_url": "https://hub.docker.com/r/libreddit/libreddit",
+          "last_updated": "2024-03-05T22:41:32.899104Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -9684,7 +11820,25 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://github.com/nitnelave/lldap\" target=\"_blank\">https://github.com/nitnelave/lldap</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/nitnelave/lldap\" target=\"_blank\">https://github.com/nitnelave/lldap</a><br><br><h3><b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/tools/install_lldap.sh\" target=\"_blank\">Pre-installation script</a> must be RAN before you install: </b>wget -qO- https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/tools/install_lldap.sh | bash</h3><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 1847451,
+          "pulls_formatted": "1.8M",
+          "stars": 9,
+          "hub_url": "https://hub.docker.com/r/nitnelave/lldap",
+          "last_updated": "2026-09-22T23:32:48.760727Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/lldap/lldap",
+          "stars": 6690,
+          "forks": 372,
+          "issues": 161,
+          "updated": "2026-11-29T02:42:46Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -9720,7 +11874,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://github.com/krateng/maloja\" target=\"_blank\">https://github.com/krateng/maloja</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/krateng/maloja/blob/master/README.md\" target=\"_blank\">https://github.com/krateng/maloja/blob/master/README.md</a><br><br><h3><b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/tools/install_maloja.sh\" target=\"_blank\">Pre-installation script</a> must be RAN before you install: </b>wget -qO- https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/tools/install_maloja.sh | bash</h3><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 1381099,
+          "pulls_formatted": "1.4M",
+          "stars": 13,
+          "hub_url": "https://hub.docker.com/r/krateng/maloja",
+          "last_updated": "2026-11-26T12:06:48.646851Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -9802,7 +11966,17 @@
           "container": "/app/data"
         }
       ],
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 16629180,
+          "pulls_formatted": "16.6M",
+          "stars": 136,
+          "hub_url": "https://hub.docker.com/r/hkotel/mealie",
+          "last_updated": "2026-11-29T13:02:17.74903Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -9838,7 +12012,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://hub.docker.com/r/alexta69/metube\" target=\"_blank\">https://hub.docker.com/r/alexta69/metube</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/alexta69/metube\" target=\"_blank\">https://github.com/alexta69/metube</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 57568562,
+          "pulls_formatted": "57.6M",
+          "stars": 163,
+          "hub_url": "https://hub.docker.com/r/alexta69/metube",
+          "last_updated": "2026-11-24T00:12:36.364492Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -9871,7 +12055,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://www.minecraft.net/en-us\" target=\"_blank\">https://www.minecraft.net/en-us</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/itzg/docker-minecraft-server#using-docker-compose\" target=\"_blank\">https://github.com/itzg/docker-minecraft-server#using-docker-compose</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 442698084,
+          "pulls_formatted": "442.7M",
+          "stars": 2217,
+          "hub_url": "https://hub.docker.com/r/itzg/minecraft-server",
+          "last_updated": "2026-11-27T19:02:47.683935Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -9932,7 +12126,17 @@
           "container": "/host/etc/os-release:ro"
         }
       ],
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 533314206,
+          "pulls_formatted": "533.3M",
+          "stars": 572,
+          "hub_url": "https://hub.docker.com/r/netdata/netdata",
+          "last_updated": "2026-11-29T01:26:32.657123Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -10046,7 +12250,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://nginxproxymanager.com/\" target=\"_blank\">https://nginxproxymanager.com/</a><br><b>Official Docker Documentation: </b><a href=\"https://nginxproxymanager.com/setup/\" target=\"_blank\">https://nginxproxymanager.com/setup/</a><br><h3><b>Pi-Hosted dedicated documentation: </b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/docs/nginx_proxy_manager.md\" target=\"_blank\">nginx_proxy_manager.md</a></h3><br><br><br><b>Youtube Video: </b><a href=https://www.youtube.com/watch?v=yl2Laxbqvo8&list=PL846hFPMqg3jwkxcScD1xw2bKXrJVvarc&index=10 target=\"_blank\">Novaspirit Tech - Installing Nginx Proxy Manager on Docker</a><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 303946049,
+          "pulls_formatted": "303.9M",
+          "stars": 1286,
+          "hub_url": "https://hub.docker.com/r/jc21/nginx-proxy-manager",
+          "last_updated": "2026-11-19T02:58:52.298114Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -10090,7 +12304,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://nginxproxymanager.com/\" target=\"_blank\">https://nginxproxymanager.com/</a><br><b>Official Docker Documentation: </b><a href=\"https://nginxproxymanager.com/setup/\" target=\"_blank\">https://nginxproxymanager.com/setup/</a><br><h3><b>Pi-Hosted dedicated documentation: </b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/docs/nginx_proxy_manager.md\" target=\"_blank\">nginx_proxy_manager.md</a></h3><br><br><br><b>Youtube Video: </b><a href=https://www.youtube.com/watch?v=yl2Laxbqvo8&list=PL846hFPMqg3jwkxcScD1xw2bKXrJVvarc&index=10 target=\"_blank\">Novaspirit Tech - Installing Nginx Proxy Manager on Docker</a><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 303946049,
+          "pulls_formatted": "303.9M",
+          "stars": 1286,
+          "hub_url": "https://hub.docker.com/r/jc21/nginx-proxy-manager",
+          "last_updated": "2026-11-19T02:58:52.298114Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -10176,7 +12400,17 @@
       "type": 1,
       "privileged": true,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://github.com/azinchen/nordvpn\" target=\"_blank\">https://github.com/azinchen/nordvpn</a><br><b>Official Docker Documentation: </b><a href=\"https://hub.docker.com/r/azinchen/nordvpn\" target=\"_blank\">https://hub.docker.com/r/azinchen/nordvpn</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 3383023,
+          "pulls_formatted": "3.4M",
+          "stars": 28,
+          "hub_url": "https://hub.docker.com/r/azinchen/nordvpn",
+          "last_updated": "2026-11-07T15:57:35.281226Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -10232,7 +12466,17 @@
       "title": "NUT Server",
       "type": 1,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://networkupstools.org\" target=\"_blank\">https://networkupstools.org</a><br><b>Official Docker Documentation: </b><a href=\"https://hub.docker.com/r/instantlinux/nut-upsd\" target=\"_blank\">https://hub.docker.com/r/instantlinux/nut-upsd</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 2965455,
+          "pulls_formatted": "3.0M",
+          "stars": 45,
+          "hub_url": "https://hub.docker.com/r/instantlinux/nut-upsd",
+          "last_updated": "2026-11-07T16:13:47.746241Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -10274,7 +12518,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://octoprint.org/\" target=\"_blank\">https://octoprint.org/</a><br><b>Official Docker Documentation: </b><a href=\"https://hub.docker.com/r/octoprint/octoprint\" target=\"_blank\">https://hub.docker.com/r/octoprint/octoprint</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 15844764,
+          "pulls_formatted": "15.8M",
+          "stars": 228,
+          "hub_url": "https://hub.docker.com/r/octoprint/octoprint",
+          "last_updated": "2026-11-26T17:44:10.370942Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -10318,7 +12572,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://www.tp-link.com/us/business-networking/omada-sdn-controller/\" target=\"_blank\">https://www.tp-link.com/us/business-networking/omada-sdn-controller/</a><br><b>Official Docker Documentation: </b><a href=\"https://hub.docker.com/r/mbentley/omada-controller\" target=\"_blank\">https://hub.docker.com/r/mbentley/omada-controller</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 26202260,
+          "pulls_formatted": "26.2M",
+          "stars": 292,
+          "hub_url": "https://hub.docker.com/r/mbentley/omada-controller",
+          "last_updated": "2026-11-27T08:30:22.68734Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -10355,7 +12619,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://organizr.app/\" target=\"_blank\">https://organizr.app/</a><br><b>Official Docker Documentation: </b><a href=\"https://hub.docker.com/r/organizr/organizr\" target=\"_blank\">https://hub.docker.com/r/organizr/organizr</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 77004847,
+          "pulls_formatted": "77.0M",
+          "stars": 200,
+          "hub_url": "https://hub.docker.com/r/organizr/organizr",
+          "last_updated": "2026-11-20T10:27:38.83522Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -10594,7 +12868,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://www.pgadmin.org/\" target=\"_blank\">https://www.pgadmin.org/</a><br><b>Official Docker Documentation: </b><a href=\"https://www.pgadmin.org/docs/pgadmin4/latest/container_deployment.html\" target=\"_blank\">https://www.pgadmin.org/docs/pgadmin4/latest/container_deployment.html</a><br><br><h3><b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/tools/install_pgadmin.sh\" target=\"_blank\">Pre-installation script</a> must be RAN before you install: </b>wget -qO- https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/tools/install_pgadmin.sh | bash</h3><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 458113511,
+          "pulls_formatted": "458.1M",
+          "stars": 1520,
+          "hub_url": "https://hub.docker.com/r/dpage/pgadmin4",
+          "last_updated": "2026-10-29T15:29:28.380121Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -10627,7 +12911,17 @@
           "container": "/etc/dnsmasq.d"
         }
       ],
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 202806,
+          "pulls_formatted": "202.8K",
+          "stars": 0,
+          "hub_url": "https://hub.docker.com/r/oijkn/pihole-doh-dot",
+          "last_updated": "2021-12-28T21:31:13.171289Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -10699,7 +12993,17 @@
           "container": "/etc/dnsmasq.d"
         }
       ],
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 2441860,
+          "pulls_formatted": "2.4M",
+          "stars": 68,
+          "hub_url": "https://hub.docker.com/r/cbcrowe/pihole-unbound",
+          "last_updated": "2024-04-29T02:22:48.516014Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -10735,7 +13039,25 @@
       ],
       "privileged": true,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"http://www.penguintutor.com/projects/pixel-server\" target=\"_blank\">http://www.penguintutor.com/projects/pixel-server</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/Macleykun/pixel-server\" target=\"_blank\">https://github.com/Macleykun/pixel-server</a><br><h3><b>Pi-Hosted dedicated documentation: </b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/docs/pixel-server_setup.md\" target=\"_blank\">pixel-server_setup.md</a></h3><br><br><h3><b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/tools/install_pixel-server.sh\" target=\"_blank\">Pre-installation script</a> must be RAN before you install: </b>wget -qO- https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/tools/install_pixel-server.sh | bash</h3><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 1880,
+          "pulls_formatted": "1.9K",
+          "stars": 0,
+          "hub_url": "https://hub.docker.com/r/macley/pixel-server",
+          "last_updated": "2025-01-26T13:27:02.63311Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/Macleykun/pixel-server",
+          "stars": 10,
+          "forks": 3,
+          "issues": 0,
+          "updated": "2026-03-11T08:18:33Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "categories": [
@@ -10779,7 +13101,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://privatebin.info/\" target=\"_blank\">https://privatebin.info/</a><br><b>Official Docker Documentation: </b><a href=\"https://hub.docker.com/r/privatebin/nginx-fpm-alpine\" target=\"_blank\">https://hub.docker.com/r/privatebin/nginx-fpm-alpine</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 34687799,
+          "pulls_formatted": "34.7M",
+          "stars": 97,
+          "hub_url": "https://hub.docker.com/r/privatebin/nginx-fpm-alpine",
+          "last_updated": "2026-11-29T04:43:50.17179Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -10929,7 +13261,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://www.samba.org/\" target=\"_blank\">https://www.samba.org/</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/dperson/samba\" target=\"_blank\">https://github.com/dperson/samba</a><br><br><br><b>Youtube Videos:</b><br><ul><li><a href=https://www.youtube.com/watch?v=2zZ3_1GRWrM&list=PL846hFPMqg3jwkxcScD1xw2bKXrJVvarc&index=11 target=\"_blank\">Novaspirit Tech - Setting up Raspberry Pi Samba Server For File Sharing on Docker</a></li><li><a href=https://www.youtube.com/watch?v=9ln6UFH4z8o target=\"_blank\">Novaspirit Tech - Building NAS with Container</a></li></ul><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 95111580,
+          "pulls_formatted": "95.1M",
+          "stars": 674,
+          "hub_url": "https://hub.docker.com/r/dperson/samba",
+          "last_updated": "2021-07-30T17:54:02.695359Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -10966,7 +13308,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://docs.searxng.org/\" target=\"_blank\">https://docs.searxng.org/</a><br><b>Official Docker Documentation: </b><a href=\"https://docs.searxng.org/admin/installation-docker.html\" target=\"_blank\">https://docs.searxng.org/admin/installation-docker.html</a><br><h3><b>Pi-Hosted dedicated documentation: </b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/docs/searxng.md\" target=\"_blank\">searxng.md</a></h3><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 123072869,
+          "pulls_formatted": "123.1M",
+          "stars": 197,
+          "hub_url": "https://hub.docker.com/r/searxng/searxng",
+          "last_updated": "2026-11-29T10:12:16.27063Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -10985,7 +13337,17 @@
       "title": "Sshwifty",
       "type": 1,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://sshwifty.herokuapp.com/\" target=\"_blank\">https://sshwifty.herokuapp.com/</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/nirui/sshwifty#docker-image\" target=\"_blank\">https://github.com/nirui/sshwifty#docker-image</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 3508388,
+          "pulls_formatted": "3.5M",
+          "stars": 46,
+          "hub_url": "https://hub.docker.com/r/niruix/sshwifty",
+          "last_updated": "2026-11-24T06:57:19.88725Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -11023,7 +13385,17 @@
       "title": "SurrealDB",
       "type": 1,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://surrealdb.com/\" target=\"_blank\">https://surrealdb.com/</a><br><b>Official Docker Documentation: </b><a href=\"https://hub.docker.com/r/surrealdb/surrealdb\" target=\"_blank\">https://hub.docker.com/r/surrealdb/surrealdb</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 4196833,
+          "pulls_formatted": "4.2M",
+          "stars": 77,
+          "hub_url": "https://hub.docker.com/r/surrealdb/surrealdb",
+          "last_updated": "2026-11-29T00:31:24.751846Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -11063,7 +13435,17 @@
       ],
       "network": "host",
       "privileged": true,
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 12095,
+          "pulls_formatted": "12.1K",
+          "stars": 1,
+          "hub_url": "https://hub.docker.com/r/mklements/oled_stats",
+          "last_updated": "2026-03-10T01:06:41.400651Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -11103,7 +13485,17 @@
           "container": "/var/run/docker.sock"
         }
       ],
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 3619392912,
+          "pulls_formatted": "3619.4M",
+          "stars": 3681,
+          "hub_url": "https://hub.docker.com/_/traefik",
+          "last_updated": "2026-11-24T11:10:36.481633Z",
+          "is_official": true
+        }
+      }
     },
     {
       "categories": [
@@ -11182,7 +13574,17 @@
           "container": "/etc/localtime"
         }
       ],
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 396264664,
+          "pulls_formatted": "396.3M",
+          "stars": 660,
+          "hub_url": "https://hub.docker.com/r/haugene/transmission-openvpn",
+          "last_updated": "2026-11-11T13:19:06.312875Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -11261,7 +13663,17 @@
           "container": "/etc/localtime"
         }
       ],
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 396264664,
+          "pulls_formatted": "396.3M",
+          "stars": 660,
+          "hub_url": "https://hub.docker.com/r/haugene/transmission-openvpn",
+          "last_updated": "2026-11-11T13:19:06.312875Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -11319,7 +13731,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://github.com/pducharme/UniFi-Video-Controller\" target=\"_blank\">https://github.com/pducharme/UniFi-Video-Controller</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/pducharme/UniFi-Video-Controller\" target=\"_blank\">https://github.com/pducharme/UniFi-Video-Controller</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 18731927,
+          "pulls_formatted": "18.7M",
+          "stars": 145,
+          "hub_url": "https://hub.docker.com/r/pducharme/unifi-video-controller",
+          "last_updated": "2021-07-03T12:16:50.521252Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -11363,7 +13785,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://docs.unmanic.app/\" target=\"_blank\">https://docs.unmanic.app/</a><br><b>Official Docker Documentation: </b><a href=\"https://docs.unmanic.app/docs/installation/docker\" target=\"_blank\">https://docs.unmanic.app/docs/installation/docker</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 16756738,
+          "pulls_formatted": "16.8M",
+          "stars": 57,
+          "hub_url": "https://hub.docker.com/r/josh5/unmanic",
+          "last_updated": "2026-10-02T20:43:38.991395Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -11404,7 +13836,17 @@
         }
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://www.urbackup.org/\" target=\"_blank\">https://www.urbackup.org/</a><br><b>Official Docker Documentation: </b><a href=\"https://www.github.com/uroni/urbackup-server-docker\" target=\"_blank\">https://www.github.com/uroni/urbackup-server-docker</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 25666251,
+          "pulls_formatted": "25.7M",
+          "stars": 96,
+          "hub_url": "https://hub.docker.com/r/uroni/urbackup-server",
+          "last_updated": "2026-08-30T17:25:51.04269Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -11423,7 +13865,17 @@
       "title": "Vlmcsd - KMS",
       "type": 1,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://hub.docker.com/r/mikolatero/vlmcsd\" target=\"_blank\">https://hub.docker.com/r/mikolatero/vlmcsd</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/mikolatero/docker-vlmcsd\" target=\"_blank\">https://github.com/mikolatero/docker-vlmcsd</a><br><br><br>",
-      "maintainer": " https://github.com/novaspirit/pi-hosted/"
+      "maintainer": " https://github.com/novaspirit/pi-hosted/",
+      "metadata": {
+        "docker": {
+          "pulls": 19859986,
+          "pulls_formatted": "19.9M",
+          "stars": 297,
+          "hub_url": "https://hub.docker.com/r/mikolatero/vlmcsd",
+          "last_updated": "2025-12-22T18:22:14.702305Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -11649,7 +14101,17 @@
           "bind": "/var/run/docker.sock"
         }
       ],
-      "maintainer": " https://github.com/shmolf/portainer-templates/"
+      "maintainer": " https://github.com/shmolf/portainer-templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 8256214695,
+          "pulls_formatted": "8256.2M",
+          "stars": 1243,
+          "hub_url": "https://hub.docker.com/r/containrrr/watchtower",
+          "last_updated": "2024-01-03T11:29:04.187936Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -11706,7 +14168,17 @@
           "container": "/usr/share/tesseract-ocr/5/tessdata"
         }
       ],
-      "maintainer": " https://github.com/shmolf/portainer-templates/"
+      "maintainer": " https://github.com/shmolf/portainer-templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 23751950,
+          "pulls_formatted": "23.8M",
+          "stars": 239,
+          "hub_url": "https://hub.docker.com/r/frooodle/s-pdf",
+          "last_updated": "2026-11-27T17:13:02.818413Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -11747,7 +14219,17 @@
           "container": "/usr/share/tesseract-ocr/5/tessdata"
         }
       ],
-      "maintainer": " https://github.com/shmolf/portainer-templates/"
+      "maintainer": " https://github.com/shmolf/portainer-templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 170684,
+          "pulls_formatted": "170.7K",
+          "stars": 3,
+          "hub_url": "https://hub.docker.com/r/passivelemon/terraria-docker",
+          "last_updated": "2026-11-04T19:38:12.098295Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -11765,7 +14247,17 @@
         "8088:80/tcp"
       ],
       "restart_policy": "unless-stopped",
-      "maintainer": " https://github.com/shmolf/portainer-templates/"
+      "maintainer": " https://github.com/shmolf/portainer-templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 1864055,
+          "pulls_formatted": "1.9M",
+          "stars": 27,
+          "hub_url": "https://hub.docker.com/r/agentejo/cockpit",
+          "last_updated": "2021-09-06T13:48:07.561008Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 3,
@@ -11891,7 +14383,25 @@
         }
       ],
       "restart_policy": "unless-stopped",
-      "maintainer": " https://github.com/shmolf/portainer-templates/"
+      "maintainer": " https://github.com/shmolf/portainer-templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 71624326,
+          "pulls_formatted": "71.6M",
+          "stars": 742,
+          "hub_url": "https://hub.docker.com/r/linuxserver/code-server",
+          "last_updated": "2026-11-29T01:31:38.215677Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-code-server",
+          "stars": 2008,
+          "forks": 368,
+          "issues": 1,
+          "updated": "2026-11-29T00:18:55Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "type": 3,
@@ -12180,7 +14690,17 @@
           "container": "/opt/adguardhome/conf"
         }
       ],
-      "maintainer": " https://github.com/mikestraney/portainer-templates/"
+      "maintainer": " https://github.com/mikestraney/portainer-templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 209249772,
+          "pulls_formatted": "209.2M",
+          "stars": 1439,
+          "hub_url": "https://hub.docker.com/r/adguard/adguardhome",
+          "last_updated": "2026-11-27T14:03:49.476682Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -12205,7 +14725,17 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/mikestraney/portainer-templates/"
+      "maintainer": " https://github.com/mikestraney/portainer-templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 328146357,
+          "pulls_formatted": "328.1M",
+          "stars": 412,
+          "hub_url": "https://hub.docker.com/r/bitwardenrs/server",
+          "last_updated": "2022-04-24T18:08:10.733341Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -12226,7 +14756,17 @@
         }
       ],
       "privileged": true,
-      "maintainer": " https://github.com/mikestraney/portainer-templates/"
+      "maintainer": " https://github.com/mikestraney/portainer-templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 2575625,
+          "pulls_formatted": "2.6M",
+          "stars": 13,
+          "hub_url": "https://hub.docker.com/r/iron/functions",
+          "last_updated": "2018-01-26T04:50:30.434133Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -12253,7 +14793,17 @@
         }
       ],
       "privileged": true,
-      "maintainer": " https://github.com/mikestraney/portainer-templates/"
+      "maintainer": " https://github.com/mikestraney/portainer-templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 933659,
+          "pulls_formatted": "933.7K",
+          "stars": 5,
+          "hub_url": "https://hub.docker.com/r/iron/functions-ui",
+          "last_updated": "2018-10-24T20:36:41.114652Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -12275,7 +14825,17 @@
           "container": "/var/www/html/"
         }
       ],
-      "maintainer": " https://github.com/mikestraney/portainer-templates/"
+      "maintainer": " https://github.com/mikestraney/portainer-templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 718422,
+          "pulls_formatted": "718.4K",
+          "stars": 11,
+          "hub_url": "https://hub.docker.com/r/alankent/gsd",
+          "last_updated": "2016-05-06T08:43:23.503677Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 2,
@@ -12341,7 +14901,17 @@
           "container": "/mnt/extra-addons"
         }
       ],
-      "maintainer": " https://github.com/mikestraney/portainer-templates/"
+      "maintainer": " https://github.com/mikestraney/portainer-templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 58048711,
+          "pulls_formatted": "58.0M",
+          "stars": 1523,
+          "hub_url": "https://hub.docker.com/_/odoo",
+          "last_updated": "2026-11-25T00:12:58.640891Z",
+          "is_official": true
+        }
+      }
     },
     {
       "type": 1,
@@ -12362,7 +14932,17 @@
         "8443/tcp",
         "8447/tcp"
       ],
-      "maintainer": " https://github.com/mikestraney/portainer-templates/"
+      "maintainer": " https://github.com/mikestraney/portainer-templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 843690,
+          "pulls_formatted": "843.7K",
+          "stars": 92,
+          "hub_url": "https://hub.docker.com/r/plesk/plesk",
+          "last_updated": "2026-11-26T09:41:32.298476Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -12396,7 +14976,17 @@
           "container": "/var/lib/wowza"
         }
       ],
-      "maintainer": " https://github.com/mikestraney/portainer-templates/"
+      "maintainer": " https://github.com/mikestraney/portainer-templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 47827,
+          "pulls_formatted": "47.8K",
+          "stars": 19,
+          "hub_url": "https://hub.docker.com/r/sameersbn/wowza",
+          "last_updated": "2017-02-06T15:29:28.905714Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -12449,7 +15039,25 @@
           "value": "mydnschallenge"
         }
       ],
-      "maintainer": " https://github.com/mediadepot/templates/"
+      "maintainer": " https://github.com/mediadepot/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 19213932,
+          "pulls_formatted": "19.2M",
+          "stars": 30,
+          "hub_url": "https://hub.docker.com/r/linuxserver/cardigann",
+          "last_updated": "2020-02-11T20:58:47.005026Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-cardigann",
+          "stars": 6,
+          "forks": 3,
+          "issues": 0,
+          "updated": "2023-01-28T15:49:18Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "type": 1,
@@ -12511,7 +15119,17 @@
           "value": "true"
         }
       ],
-      "maintainer": " https://github.com/mediadepot/templates/"
+      "maintainer": " https://github.com/mediadepot/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 88937035,
+          "pulls_formatted": "88.9M",
+          "stars": 78,
+          "hub_url": "https://hub.docker.com/r/coderaiser/cloudcmd",
+          "last_updated": "2026-11-26T11:11:30.55712Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -12573,7 +15191,17 @@
           "value": "mydnschallenge"
         }
       ],
-      "maintainer": " https://github.com/mediadepot/templates/"
+      "maintainer": " https://github.com/mediadepot/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 4993,
+          "pulls_formatted": "5.0K",
+          "stars": 0,
+          "hub_url": "https://hub.docker.com/r/mediadepot/duplicacy",
+          "last_updated": "2021-03-05T23:23:34.161424Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -12673,7 +15301,25 @@
           "value": "mydnschallenge"
         }
       ],
-      "maintainer": " https://github.com/mediadepot/templates/"
+      "maintainer": " https://github.com/mediadepot/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 14524321,
+          "pulls_formatted": "14.5M",
+          "stars": 30,
+          "hub_url": "https://hub.docker.com/r/silverwind/droppy",
+          "last_updated": "2020-08-24T18:47:55.744596Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/silverwind/droppy",
+          "stars": 1613,
+          "forks": 185,
+          "issues": 90,
+          "updated": "2026-11-14T19:10:54Z",
+          "license": "BSD-2-Clause"
+        }
+      }
     },
     {
       "type": 3,
@@ -12734,7 +15380,17 @@
           "value": "mydnschallenge"
         }
       ],
-      "maintainer": " https://github.com/mediadepot/templates/"
+      "maintainer": " https://github.com/mediadepot/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 10958601,
+          "pulls_formatted": "11.0M",
+          "stars": 23,
+          "hub_url": "https://hub.docker.com/r/housewrecker/gaps",
+          "last_updated": "2022-04-01T18:54:40.97879Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -12835,7 +15491,25 @@
           "value": "mydnschallenge"
         }
       ],
-      "maintainer": " https://github.com/mediadepot/templates/"
+      "maintainer": " https://github.com/mediadepot/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 18758799,
+          "pulls_formatted": "18.8M",
+          "stars": 129,
+          "hub_url": "https://hub.docker.com/r/linuxserver/healthchecks",
+          "last_updated": "2026-11-27T21:17:35.908334Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-healthchecks",
+          "stars": 206,
+          "forks": 39,
+          "issues": 1,
+          "updated": "2026-11-27T21:00:39Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "type": 3,
@@ -12912,7 +15586,17 @@
         }
       ],
       "labels": [],
-      "maintainer": " https://github.com/mediadepot/templates/"
+      "maintainer": " https://github.com/mediadepot/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 11983886,
+          "pulls_formatted": "12.0M",
+          "stars": 1,
+          "hub_url": "https://hub.docker.com/r/logzio/docker-collector-logs",
+          "last_updated": "2025-07-30T09:41:16.199121Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -12961,7 +15645,17 @@
         }
       ],
       "labels": [],
-      "maintainer": " https://github.com/mediadepot/templates/"
+      "maintainer": " https://github.com/mediadepot/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 694964,
+          "pulls_formatted": "695.0K",
+          "stars": 0,
+          "hub_url": "https://hub.docker.com/r/logzio/docker-collector-metrics",
+          "last_updated": "2020-12-15T18:46:59.499098Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 3,
@@ -13049,7 +15743,25 @@
           "value": "32400"
         }
       ],
-      "maintainer": " https://github.com/mediadepot/templates/"
+      "maintainer": " https://github.com/mediadepot/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 913466476,
+          "pulls_formatted": "913.5M",
+          "stars": 2169,
+          "hub_url": "https://hub.docker.com/r/linuxserver/plex",
+          "last_updated": "2026-11-23T21:22:13.000647Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver/docker-plex",
+          "stars": 1446,
+          "forks": 225,
+          "issues": 3,
+          "updated": "2026-11-19T19:34:34Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "type": 3,
@@ -13180,7 +15892,17 @@
         }
       ],
       "labels": [],
-      "maintainer": " https://github.com/mediadepot/templates/"
+      "maintainer": " https://github.com/mediadepot/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 40665395,
+          "pulls_formatted": "40.7M",
+          "stars": 261,
+          "hub_url": "https://hub.docker.com/r/stilliard/pure-ftpd",
+          "last_updated": "2026-11-15T10:21:28.09108Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -13241,7 +15963,17 @@
           "value": "mydnschallenge"
         }
       ],
-      "maintainer": " https://github.com/mediadepot/templates/"
+      "maintainer": " https://github.com/mediadepot/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 6521475,
+          "pulls_formatted": "6.5M",
+          "stars": 19,
+          "hub_url": "https://hub.docker.com/r/jlesage/qdirstat",
+          "last_updated": "2026-11-26T12:45:59.199766Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -13267,7 +15999,17 @@
           "bind": "/opt/mediadepot/apps"
         }
       ],
-      "maintainer": " https://github.com/mediadepot/templates/"
+      "maintainer": " https://github.com/mediadepot/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 2461,
+          "pulls_formatted": "2.5K",
+          "stars": 0,
+          "hub_url": "https://hub.docker.com/r/mediadepot/rclone",
+          "last_updated": "2018-12-16T18:07:13.422522Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -13383,7 +16125,25 @@
           "value": "mydnschallenge"
         }
       ],
-      "maintainer": " https://github.com/mediadepot/templates/"
+      "maintainer": " https://github.com/mediadepot/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 41341411,
+          "pulls_formatted": "41.3M",
+          "stars": 143,
+          "hub_url": "https://hub.docker.com/r/linuxserver/sickrage",
+          "last_updated": "2019-05-30T19:05:39.318977Z",
+          "is_official": false
+        },
+        "github": {
+          "url": "https://github.com/linuxserver-archive/docker-sickrage",
+          "stars": 40,
+          "forks": 26,
+          "issues": 0,
+          "updated": "2024-05-04T09:33:43Z",
+          "license": "GPL-3.0"
+        }
+      }
     },
     {
       "type": 1,
@@ -13454,7 +16214,17 @@
           "value": "mydnschallenge"
         }
       ],
-      "maintainer": " https://github.com/mediadepot/templates/"
+      "maintainer": " https://github.com/mediadepot/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 11583892,
+          "pulls_formatted": "11.6M",
+          "stars": 32,
+          "hub_url": "https://hub.docker.com/r/mozilla/syncserver",
+          "last_updated": "2022-02-17T00:23:00.958191Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -13499,7 +16269,17 @@
           "value": "mydnschallenge"
         }
       ],
-      "maintainer": " https://github.com/mediadepot/templates/"
+      "maintainer": " https://github.com/mediadepot/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 5711,
+          "pulls_formatted": "5.7K",
+          "stars": 0,
+          "hub_url": "https://hub.docker.com/r/mediadepot/urlwatch",
+          "last_updated": "2018-11-13T17:29:55.038887Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -13581,7 +16361,17 @@
         }
       ],
       "labels": [],
-      "maintainer": " https://github.com/mediadepot/templates/"
+      "maintainer": " https://github.com/mediadepot/templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 5723105,
+          "pulls_formatted": "5.7M",
+          "stars": 67,
+          "hub_url": "https://hub.docker.com/r/delfer/alpine-ftp-server",
+          "last_updated": "2026-11-14T10:34:21.734363Z",
+          "is_official": false
+        }
+      }
     },
     {
       "type": 1,
@@ -13731,7 +16521,17 @@
           "container": "/config"
         }
       ],
-      "maintainer": " https://github.com/SelfhostedPro/selfhosted_templates/"
+      "maintainer": " https://github.com/SelfhostedPro/selfhosted_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 2353820,
+          "pulls_formatted": "2.4M",
+          "stars": 16,
+          "hub_url": "https://hub.docker.com/r/sgtsquiggs/deluge-openvpn",
+          "last_updated": "2020-11-26T00:02:52.241201Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -13748,7 +16548,17 @@
       "restart_policy": "unless-stopped",
       "title": "Dradis",
       "type": 1,
-      "maintainer": " https://github.com/SelfhostedPro/selfhosted_templates/"
+      "maintainer": " https://github.com/SelfhostedPro/selfhosted_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 112461,
+          "pulls_formatted": "112.5K",
+          "stars": 2,
+          "hub_url": "https://hub.docker.com/r/raesene/dradis",
+          "last_updated": "2022-01-21T12:07:36.616162Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -13794,7 +16604,17 @@
           "container": "/etc/localtime:ro"
         }
       ],
-      "maintainer": " https://github.com/Qballjos/portainer_templates/"
+      "maintainer": " https://github.com/Qballjos/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 397711963,
+          "pulls_formatted": "397.7M",
+          "stars": 1067,
+          "hub_url": "https://hub.docker.com/r/gitea/gitea",
+          "last_updated": "2026-11-29T12:36:37.836787Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -13830,7 +16650,17 @@
           "container": "/app/config"
         }
       ],
-      "maintainer": " https://github.com/Qballjos/portainer_templates/"
+      "maintainer": " https://github.com/Qballjos/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 42324692,
+          "pulls_formatted": "42.3M",
+          "stars": 143,
+          "hub_url": "https://hub.docker.com/r/fallenbagel/jellyseerr",
+          "last_updated": "2026-10-13T23:21:50.098157Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -13848,7 +16678,17 @@
       "restart_policy": "unless-stopped",
       "title": "Passky Client",
       "type": 1,
-      "maintainer": " https://github.com/Qballjos/portainer_templates/"
+      "maintainer": " https://github.com/Qballjos/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 67370,
+          "pulls_formatted": "67.4K",
+          "stars": 1,
+          "hub_url": "https://hub.docker.com/r/rabbitcompany/passky-client",
+          "last_updated": "2025-10-10T13:41:49.481539Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -13884,7 +16724,17 @@
           "container": "/var/www/html/databases"
         }
       ],
-      "maintainer": " https://github.com/Qballjos/portainer_templates/"
+      "maintainer": " https://github.com/Qballjos/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 65379,
+          "pulls_formatted": "65.4K",
+          "stars": 2,
+          "hub_url": "https://hub.docker.com/r/rabbitcompany/passky-server",
+          "last_updated": "2026-10-21T09:44:31.243079Z",
+          "is_official": false
+        }
+      }
     },
     {
       "categories": [
@@ -13921,7 +16771,18 @@
           "container": "/usr/src/app/analytics"
         }
       ],
-      "maintainer": " https://github.com/Qballjos/portainer_templates/"
+      "maintainer": " https://github.com/Qballjos/portainer_templates/",
+      "metadata": {
+        "docker": {
+          "pulls": 1940201,
+          "pulls_formatted": "1.9M",
+          "stars": 33,
+          "hub_url": "https://hub.docker.com/r/rdavidoff/twitch-channel-points-miner-v2",
+          "last_updated": "2026-07-16T12:20:27.056676Z",
+          "is_official": false
+        }
+      }
     }
-  ]
+  ],
+  "enriched_at": "2026-11-29T14:55:28.095550+00:00"
 }
